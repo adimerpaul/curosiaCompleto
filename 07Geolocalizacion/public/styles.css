@@ -1,0 +1,170 @@
+:root {
+  --bg: #f4efe4;
+  --panel: rgba(250, 245, 235, 0.96);
+  --ink: #211811;
+  --muted: #67574b;
+  --accent: #b22222;
+  --accent-2: #114b8c;
+  --line: rgba(33, 24, 17, 0.12);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at top left, rgba(245, 176, 65, 0.22), transparent 28%),
+    linear-gradient(135deg, #efe3c7, #f7f3ea 55%, #e6dcc9);
+}
+
+.layout {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 360px 1fr;
+}
+
+.panel {
+  padding: 24px;
+  background: var(--panel);
+  border-right: 1px solid var(--line);
+  overflow-y: auto;
+  backdrop-filter: blur(8px);
+}
+
+.eyebrow {
+  display: inline-block;
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: rgba(17, 75, 140, 0.12);
+  color: var(--accent-2);
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+h1 {
+  margin: 14px 0 8px;
+  font-size: 32px;
+  line-height: 1.05;
+}
+
+.muted {
+  margin: 0 0 18px;
+  color: var(--muted);
+}
+
+.map-shell {
+  min-height: 100vh;
+}
+
+#map {
+  width: 100%;
+  height: 100vh;
+}
+
+.group-list,
+.selected-card {
+  display: grid;
+  gap: 10px;
+}
+
+.group-item,
+.selected-card,
+.field select {
+  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.72);
+  border-radius: 16px;
+}
+
+.group-item {
+  padding: 12px 14px;
+}
+
+.group-item strong,
+.selected-card strong {
+  display: block;
+  margin-bottom: 4px;
+}
+
+.group-item small,
+.selected-card small {
+  color: var(--muted);
+}
+
+.field {
+  display: grid;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.field span {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.field select {
+  width: 100%;
+  padding: 12px;
+  font: inherit;
+}
+
+.selected-card {
+  padding: 16px;
+}
+
+.route-label {
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  border-radius: 999px;
+  padding: 4px 8px;
+  font-weight: 700;
+}
+
+.custom-marker {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: #fff;
+  font-size: 18px;
+  border: 2px solid rgba(255, 255, 255, 0.9);
+  box-shadow: 0 10px 18px rgba(0, 0, 0, 0.18);
+}
+
+.marker-diablada { background: #c62828; }
+.marker-morenada { background: #6a1b9a; }
+.marker-llamerada { background: #ef6c00; }
+.marker-caporales { background: #00897b; }
+.marker-tobas { background: #5d4037; }
+.marker-tinkus { background: #3949ab; }
+.marker-incas { background: #2e7d32; }
+.marker-zamponeros { background: #0277bd; }
+.marker-saya { background: #8e24aa; }
+.marker-cullaguada { background: #ad1457; }
+.marker-autoctono { background: #455a64; }
+.marker-estilizada { background: #00838f; }
+.marker-default { background: #546e7a; }
+
+@media (max-width: 900px) {
+  .layout {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto 1fr;
+  }
+
+  .panel {
+    max-height: 42vh;
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+  }
+
+  #map {
+    height: 58vh;
+  }
+}

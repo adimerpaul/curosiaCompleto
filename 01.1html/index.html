@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pac-Man HTML</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app">
+    <header class="hud">
+      <div>
+        <h1>Pac-Man</h1>
+        <p>Usa las flechas o WASD para jugar.</p>
+      </div>
+      <div class="stats">
+        <p>Puntos: <span id="score">0</span></p>
+        <p>Vidas: <span id="lives">3</span></p>
+      </div>
+    </header>
+
+    <section class="board-wrap">
+      <div id="board" class="board" aria-label="Tablero de juego"></div>
+    </section>
+
+    <footer class="controls">
+      <button id="restart" type="button">Reiniciar</button>
+      <p id="message">Come todos los puntos y evita a los fantasmas.</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

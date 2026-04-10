@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sacar Ficha</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <div>
+          <h1 class="title">Sacar ficha</h1>
+          <p class="subtitle">Seleccione el tipo de atencion.</p>
+        </div>
+        <nav class="nav">
+          <a href="/">Sacar ficha</a>
+          <a href="/cajero">Cajero</a>
+          <a href="/visor">Visor</a>
+        </nav>
+      </div>
+
+      <div class="grid grid-2">
+        <section class="card">
+          <h2>Tipos de ficha</h2>
+          <div class="actions">
+            <button data-type="general">General</button>
+            <button data-type="tercera_edad">Tercera edad</button>
+            <button data-type="embarazada">Embarazada</button>
+            <button data-type="emergencia" class="danger">Emergencia</button>
+          </div>
+          <div id="ticket-message" class="message"></div>
+        </section>
+
+        <section class="card">
+          <h2>Ultima ficha emitida</h2>
+          <div id="last-ticket" class="ticket-code muted">Sin fichas</div>
+          <p id="last-ticket-type" class="desk"></p>
+          <p class="muted">La ficha generada aparece aqui para una prueba rapida.</p>
+        </section>
+      </div>
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="/js/kiosk.js"></script>
+  </body>
+</html>

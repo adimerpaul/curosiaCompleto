@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cajero</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <div>
+          <h1 class="title">Panel de cajero</h1>
+          <p class="subtitle">Llame fichas por tipo y vea cuantas siguen pendientes.</p>
+        </div>
+        <nav class="nav">
+          <a href="/">Sacar ficha</a>
+          <a href="/cajero">Cajero</a>
+          <a href="/visor">Visor</a>
+        </nav>
+      </div>
+
+      <section class="card">
+        <label for="desk">Numero o nombre del cajero</label>
+        <input id="desk" type="text" placeholder="Ejemplo: Caja 1" value="Caja 1" />
+        <div id="cashier-message" class="message"></div>
+      </section>
+
+      <section class="grid grid-4" id="summary-grid"></section>
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="/js/cajero.js"></script>
+  </body>
+</html>

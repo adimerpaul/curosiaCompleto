@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Visor</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <div>
+          <h1 class="title">Visor de turnos</h1>
+          <p class="subtitle">Muestra la ficha llamada en tiempo real.</p>
+        </div>
+        <nav class="nav">
+          <a href="/">Sacar ficha</a>
+          <a href="/cajero">Cajero</a>
+          <a href="/visor">Visor</a>
+        </nav>
+      </div>
+
+      <div class="grid grid-2">
+        <section class="card">
+          <span class="pill">Llamando ahora</span>
+          <div id="current-ticket" class="ticket-code muted">Esperando</div>
+          <div id="current-desk" class="desk"></div>
+          <p id="current-type" class="muted"></p>
+        </section>
+
+        <section class="card">
+          <h2>Ultimas llamadas</h2>
+          <ul id="recent-list" class="list"></ul>
+        </section>
+      </div>
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="/js/visor.js"></script>
+  </body>
+</html>
